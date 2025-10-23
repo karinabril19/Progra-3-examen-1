@@ -1,0 +1,14 @@
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\bin\Debug\net8.0\Examen1 Progra 3.exe
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\bin\Debug\net8.0\Examen1 Progra 3.deps.json
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\bin\Debug\net8.0\Examen1 Progra 3.runtimeconfig.json
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\bin\Debug\net8.0\Examen1 Progra 3.dll
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\bin\Debug\net8.0\Examen1 Progra 3.pdb
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.AssemblyInfoInputs.cache
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.AssemblyInfo.cs
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.csproj.CoreCompileInputs.cache
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.dll
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\refint\Examen1 Progra 3.dll
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.pdb
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\Examen1 Progra 3.genruntimeconfig.cache
+C:\Users\karin\OneDrive\Desktop\Examen1 Progra 3\obj\Debug\net8.0\ref\Examen1 Progra 3.dll
